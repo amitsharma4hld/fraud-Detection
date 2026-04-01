@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Fraud Detection</string>
+    <string name="vin_back_icon">←</string>
+    <string name="vin_scanner_title">VIN SCANNER</string>
+    <string name="vin_flash_icon">⚡</string>
+    <string name="vin_help_icon">\?</string>
+    <string name="vin_detection">DETECTION:</string>
+    <string name="vin_ready">READY</string>
+    <string name="vin_processing">PROCESSING</string>
+    <string name="vin_authentic">AUTHENTIC</string>
+    <string name="vin_rejected">REJECTED</string>
+    <string name="vin_suspicious">SUSPICIOUS</string>
+    <string name="vin_unprocessable">UNPROCESSABLE</string>
+    <string name="vin_capture_failed">Capture failed. Please retry.</string>
+    <string name="vin_instruction_title">Align VIN within the frame</string>
+    <string name="vin_instruction_subtitle">Ensure the text is clear and well-lit. Avoid shadows and heavy glares.</string>
+    <string name="vin_capture_icon">◎</string>
+    <string name="vin_reset">Reset</string>
+</resources>

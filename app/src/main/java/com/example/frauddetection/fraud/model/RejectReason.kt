@@ -1,0 +1,12 @@
+package com.example.frauddetection.fraud.model
+
+enum class RejectReason {
+    SCREEN_DETECTED,
+    PRINT_DETECTED,
+    PHOTOCOPY_DETECTED,
+    PHOTO_OF_PHOTO_DETECTED,
+    MULTIPLE_FRAUD_SIGNALS,
+    ML_CLASSIFIER_REJECTION,
+    NO_CAMERA_MOTION,
+    IMAGE_QUALITY_FAILURE
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="vin_primary">#0052D0</color>
+    <color name="vin_primary_light">#7EA8FF</color>
+    <color name="vin_surface">#F5F7F9</color>
+    <color name="vin_text_primary">#1B1F22</color>
+    <color name="vin_text_secondary">#4E5358</color>
+    <color name="vin_preview_dark">#05080B</color>
+    <color name="vin_preview_mid">#121A22</color>
+</resources>
